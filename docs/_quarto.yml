@@ -7,7 +7,7 @@ website:
   repo-url: https://github.com/coatless-quarto/tabby/
   repo-actions: [edit, issue]
   sidebar:
-    logo: "https://github.com/user-attachments/assets/2b293570-727a-4ca2-85e6-0c308108772a"
+    logo: "tabby-animated-logo.svg"
     logo-alt: "A hexagon logo for the tabby extension."
     style: "floating"
     search: true

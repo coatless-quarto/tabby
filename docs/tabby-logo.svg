@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 519.6152 600" width="519.6152" height="600" role="img" aria-labelledby="ttl desc">
+<title id="ttl">tabby</title>
+<desc id="desc">An orange tabby cat peeks over a row of three tabs on a navy hexagon, its paws on the tab edge and its striped tail curled up behind the card. The word tabby sits below.</desc>
+<style>
+.ring{fill:#1A2540} .ring-s{stroke:#1A2540}
+.field{fill:#243352} .field-s{stroke:#243352}
+.coat{fill:#EF8A2F} .coat-s{stroke:#EF8A2F}
+.stripe{fill:#B2551B} .stripe-s{stroke:#B2551B}
+.cream{fill:#FCEBCF} .cream-s{stroke:#FCEBCF}
+.pink{fill:#EE8F8C} .pink-s{stroke:#EE8F8C}
+.ink{fill:#2A1A12} .ink-s{stroke:#2A1A12}
+.glint{fill:#FFFFFF} .glint-s{stroke:#FFFFFF}
+.card{fill:#F7EEDF} .card-s{stroke:#F7EEDF}
+.mute{fill:#506592} .mute-s{stroke:#506592}
+.code{fill:#B9C3D6} .code-s{stroke:#B9C3D6}
+.type{fill:#F7EEDF} .type-s{stroke:#F7EEDF}
+.nofill{fill:none} .round{stroke-linecap:round;stroke-linejoin:round}
+</style>
+<clipPath id="hexclip"><path d="M259.8076 0 L519.6152 150 L519.6152 450 L259.8076 600 L0 450 L0 150 Z"/></clipPath>
+<g clip-path="url(#hexclip)">
+<path class="ring" fill-rule="evenodd" d="M259.8076 0 L519.6152 150 L519.6152 450 L259.8076 600 L0 450 L0 150 Z M259.81 20.78 L501.62 160.39 L501.62 439.61 L259.81 579.22 L18 439.61 L18 160.39 Z"/>
+<path class="field" d="M259.81 20.78 L501.62 160.39 L501.62 439.61 L259.81 579.22 L18 439.61 L18 160.39 Z"/>
+<path class="nofill coat-s round" stroke-width="24" d="M386 352 C428 300 444 232 416 184 C402 160 378 158 370 172"/>
+<path class="nofill stripe-s" stroke-width="24" stroke-dasharray="10.08 14.88" stroke-dashoffset="-21.6" d="M386 352 C428 300 444 232 416 184 C402 160 378 158 370 172"/>
+<polygon class="coat coat-s round" stroke-width="12" points="188,202 194,130 238,174"/>
+<polygon class="pink pink-s round" stroke-width="6" points="198,188 199,148 226,174"/>
+<polygon class="coat coat-s round" stroke-width="12" points="316,202 310,130 266,174"/>
+<polygon class="pink pink-s round" stroke-width="6" points="306,188 305,148 278,174"/>
+<clipPath id="headclip"><ellipse cx="252" cy="226" rx="78" ry="62"/></clipPath>
+<ellipse class="coat" cx="252" cy="226" rx="78" ry="62"/>
+<g clip-path="url(#headclip)" class="nofill stripe-s round">
+<path stroke-width="9" d="M252 160 L252 190"/>
+<path stroke-width="8" d="M234 162 L239 186"/>
+<path stroke-width="7" d="M170 224 L194 229"/>
+<path stroke-width="7" d="M170 241 L192 242"/>
+<path stroke-width="8" d="M270 162 L265 186"/>
+<path stroke-width="7" d="M334 224 L310 229"/>
+<path stroke-width="7" d="M334 241 L312 242"/>
+</g>
+<ellipse class="cream" cx="239" cy="251" rx="17" ry="14"/>
+<ellipse class="cream" cx="265" cy="251" rx="17" ry="14"/>
+<ellipse class="cream" cx="252" cy="263" rx="13" ry="9"/>
+<path class="ink" d="M231 220 C231 226.08 226.97 231 222 231 C217.03 231 213 226.08 213 220 C213 213.92 217.03 209 222 209 C226.97 209 231 213.92 231 220 Z"/>
+<circle class="glint" cx="225" cy="216" r="3"/>
+<path class="ink" d="M291 220 C291 226.08 286.97 231 282 231 C277.03 231 273 226.08 273 220 C273 213.92 277.03 209 282 209 C286.97 209 291 213.92 291 220 Z"/>
+<circle class="glint" cx="285" cy="216" r="3"/>
+<polygon class="pink pink-s round" stroke-width="5" points="245,236 259,236 252,243"/>
+<path class="nofill ink-s round" stroke-width="3.2" d="M252 244 L252 250 M242 253 Q247 257 252 250 Q257 257 262 253"/>
+<path class="nofill cream-s round" opacity="0.9" stroke-width="2.6" d="M228 246 L156 236 M228 252 L156 253 M228 258 L156 269 M276 246 L348 236 M276 252 L348 253 M276 258 L348 269"/>
+<path class="card" d="M108 310 L108 290 Q108 282 116 282 L170 282 Q178 282 178 290 L178 310 Z"/>
+<rect class="coat" x="124" y="292.5" width="38" height="7" rx="3.5"/>
+<path class="mute" d="M184 310 L184 290 Q184 282 192 282 L246 282 Q254 282 254 290 L254 310 Z"/>
+<rect class="code" x="200" y="292.5" width="38" height="7" rx="3.5"/>
+<path class="mute" d="M260 310 L260 290 Q260 282 268 282 L322 282 Q330 282 330 290 L330 310 Z"/>
+<rect class="code" x="276" y="292.5" width="38" height="7" rx="3.5"/>
+<rect class="card" x="98" y="310" width="324" height="88" rx="12"/>
+<rect class="card" x="98" y="310" width="162" height="12"/>
+<rect class="code" x="118" y="328" width="156.2" height="8" rx="4"/>
+<rect class="code" x="118" y="348" width="221.52" height="8" rx="4"/>
+<rect class="code" x="118" y="368" width="119.28" height="8" rx="4"/>
+<ellipse class="coat" cx="218" cy="286" rx="20" ry="13"/>
+<path class="nofill stripe-s round" stroke-width="2.6" opacity="0.7" d="M212 280 L212 292 M224 280 L224 292"/>
+<ellipse class="coat" cx="286" cy="286" rx="20" ry="13"/>
+<path class="nofill stripe-s round" stroke-width="2.6" opacity="0.7" d="M280 280 L280 292 M292 280 L292 292"/>
+<path id="wordmark" class="type" d="M172.99 474 L172.99 426.1 L185.05 426.1 L185.05 474 Z M165.5 450.15 L165.5 440.1 L192.53 440.1 L192.53 450.15 Z M210.35 474.69 Q205.64 474.69 201.96 472.41 Q198.29 470.12 196.21 466.13 Q194.13 462.15 194.13 457.09 Q194.13 451.96 196.21 447.94 Q198.29 443.92 201.96 441.66 Q205.64 439.41 210.35 439.41 Q213.54 439.41 216.17 440.55 Q218.81 441.7 220.5 443.78 Q222.2 445.86 222.55 448.49 L222.55 465.54 Q222.2 468.25 220.5 470.29 Q218.81 472.34 216.17 473.51 Q213.54 474.69 210.35 474.69 Z M212.91 463.95 Q215.89 463.95 217.73 462.01 Q219.57 460.07 219.57 457.02 Q219.57 455.01 218.74 453.48 Q217.91 451.96 216.41 451.06 Q214.92 450.15 212.98 450.15 Q211.04 450.15 209.55 451.06 Q208.06 451.96 207.2 453.52 Q206.33 455.08 206.33 457.02 Q206.33 459.03 207.16 460.59 Q207.99 462.15 209.52 463.05 Q211.04 463.95 212.91 463.95 Z M219.08 474 L219.08 464.92 L220.82 456.6 L219.08 448.42 L219.08 440.1 L230.94 440.1 L230.94 474 Z M258.18 474.69 Q254.92 474.69 252.15 473.41 Q249.38 472.13 247.57 469.91 Q245.77 467.69 245.35 465.06 L245.35 448.49 Q245.77 445.86 247.61 443.78 Q249.44 441.7 252.22 440.55 Q254.99 439.41 258.18 439.41 Q263.1 439.41 266.84 441.66 Q270.59 443.92 272.7 447.94 Q274.81 451.96 274.81 457.09 Q274.81 462.15 272.7 466.13 Q270.59 470.12 266.84 472.41 Q263.1 474.69 258.18 474.69 Z M238.01 474 L238.01 423.47 L250.07 423.47 L250.07 448.42 L248.06 456.6 L249.79 464.92 L249.79 474 Z M256.03 463.95 Q257.97 463.95 259.46 463.05 Q260.95 462.15 261.78 460.59 Q262.61 459.03 262.61 457.02 Q262.61 455.08 261.78 453.52 Q260.95 451.96 259.43 451.06 Q257.9 450.15 255.96 450.15 Q254.02 450.15 252.53 451.06 Q251.04 451.96 250.21 453.48 Q249.38 455.01 249.38 457.02 Q249.38 459.1 250.21 460.66 Q251.04 462.22 252.56 463.08 Q254.09 463.95 256.03 463.95 Z M299.98 474.69 Q296.72 474.69 293.95 473.41 Q291.17 472.13 289.37 469.91 Q287.57 467.69 287.15 465.06 L287.15 448.49 Q287.57 445.86 289.41 443.78 Q291.24 441.7 294.02 440.55 Q296.79 439.41 299.98 439.41 Q304.9 439.41 308.64 441.66 Q312.39 443.92 314.5 447.94 Q316.61 451.96 316.61 457.09 Q316.61 462.15 314.5 466.13 Q312.39 470.12 308.64 472.41 Q304.9 474.69 299.98 474.69 Z M279.81 474 L279.81 423.47 L291.87 423.47 L291.87 448.42 L289.86 456.6 L291.59 464.92 L291.59 474 Z M297.83 463.95 Q299.77 463.95 301.26 463.05 Q302.75 462.15 303.58 460.59 Q304.41 459.03 304.41 457.02 Q304.41 455.08 303.58 453.52 Q302.75 451.96 301.22 451.06 Q299.7 450.15 297.76 450.15 Q295.82 450.15 294.33 451.06 Q292.84 451.96 292.01 453.48 Q291.17 455.01 291.17 457.02 Q291.17 459.1 292.01 460.66 Q292.84 462.22 294.36 463.08 Q295.89 463.95 297.83 463.95 Z M330.96 474.07 L317.38 440.1 L330.27 440.1 L338.59 468.04 L333.53 468.04 L341.91 440.1 L354.81 440.1 L340.87 474.07 Z M322.92 488.35 L332.97 466.24 L340.87 474.07 L335.05 488.35 Z"/>
+</g>
+</svg>
