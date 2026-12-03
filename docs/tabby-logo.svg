@@ -18,8 +18,8 @@
 </style>
 <clipPath id="hexclip"><path d="M259.8076 0 L519.6152 150 L519.6152 450 L259.8076 600 L0 450 L0 150 Z"/></clipPath>
 <g clip-path="url(#hexclip)">
+<path class="field" d="M259.81 10.39 L510.62 155.2 L510.62 444.8 L259.81 589.61 L9 444.8 L9 155.2 Z"/>
 <path class="ring" fill-rule="evenodd" d="M259.8076 0 L519.6152 150 L519.6152 450 L259.8076 600 L0 450 L0 150 Z M259.81 20.78 L501.62 160.39 L501.62 439.61 L259.81 579.22 L18 439.61 L18 160.39 Z"/>
-<path class="field" d="M259.81 20.78 L501.62 160.39 L501.62 439.61 L259.81 579.22 L18 439.61 L18 160.39 Z"/>
 <path class="nofill coat-s round" stroke-width="24" d="M386 352 C428 300 444 232 416 184 C402 160 378 158 370 172"/>
 <path class="nofill stripe-s" stroke-width="24" stroke-dasharray="10.08 14.88" stroke-dashoffset="-21.6" d="M386 352 C428 300 444 232 416 184 C402 160 378 158 370 172"/>
 <polygon class="coat coat-s round" stroke-width="12" points="188,202 194,130 238,174"/>

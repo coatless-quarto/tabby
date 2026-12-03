@@ -2,7 +2,7 @@
 >
 > This extension may change further as it is developed. Please check back for updates.
 
-# Tabby - Automatic Code Tabsets for Quarto <img src="docs/tabby-animated-logo.svg" align ="right" alt="Logo: an orange tabby cat peeking over a row of tabs." width ="150"/>
+# Tabby - Automatic Code Tabsets for Quarto <picture><source media="(prefers-color-scheme: dark)" srcset="docs/tabby-animated-logo-dark.svg"><img src="docs/tabby-animated-logo.svg" align ="right" alt="Logo: an orange tabby cat peeking over a row of tabs." width ="150"/></picture>
 
 Tabby is a Quarto extension that automatically creates tabsets for code blocks, making it easy to present multiple programming language implementations side by side. It leverages Quarto's Tabset API to create an integrated tabbing experience.
 
